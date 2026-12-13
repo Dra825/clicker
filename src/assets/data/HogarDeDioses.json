@@ -1,0 +1,10 @@
+{
+  "Enemies": [
+    {
+      "name": "Absolute Radiance",
+      "image": "assets/Clicker/HogarDeDioses/AbsoluteRadiance.webp",
+      "health": 5800,
+      "geo": 999999999
+    }
+  ]
+}

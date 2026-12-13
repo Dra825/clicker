@@ -1,0 +1,135 @@
+{
+    "Enemies": [
+        {
+            "name": "Tiktik",
+            "health": 8,
+            "geo": 4,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Tiktik.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Madre aspid",
+            "health": 18,
+            "geo": 8,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Aspid_Mother.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cazador aspid",
+            "health": 12,
+            "geo": 6,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Aspid_Hunter.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara matona",
+            "health": 12,
+            "geo": 5,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Bestiary_bug_f.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cría aspid",
+            "health": 5,
+            "geo": 3,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Aspid_Hatchling.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara guerrera",
+            "health": 16,
+            "geo": 7,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Husk_Warrior.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Goam",
+            "health": 28,
+            "geo": 12,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Bestiary_armoured-worm_f.webp",
+            "drop": {
+                "item": "Atrapaalmas",
+                "chance": 2
+            }
+        },
+        {
+            "name": "Gruzzer",
+            "health": 8,
+            "geo": 4,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Gruzzer.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Reptacillo",
+            "health": 6,
+            "geo": 3,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Crawlid.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Vengamosca",
+            "health": 8,
+            "geo": 4,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Vengefly.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara errante",
+            "health": 10,
+            "geo": 5,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Wandering_Husk.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara guardiana",
+            "health": 32,
+            "geo": 14,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Husk_Guard.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara cabezacuerno",
+            "health": 16,
+            "geo": 7,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Husk_Hornhead.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Cáscara saltarina",
+            "health": 12,
+            "geo": 5,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Leaping_Husk.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Gusano",
+            "health": 5,
+            "geo": 3,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/B_Maggot.webp",
+            "drop": "no"
+        },
+        {
+            "name": "Insecto reparador",
+            "health": 8,
+            "geo": 12,
+            "zone": "Cruces Olvidados",
+            "image": "assets/Clicker/CrucesOlvidados/Menderbug.webp",
+            "drop": "no"
+        }
+    ]
+}
